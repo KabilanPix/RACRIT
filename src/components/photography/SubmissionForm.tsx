@@ -142,7 +142,7 @@ export default function SubmissionForm() {
             </div>
             <div>
               <label className="block text-sm font-semibold text-text-light mb-2">
-                Club / College Name <span className="text-accent">*</span>
+                Club / College / Other <span className="text-accent">*</span>
               </label>
               <input
                 type="text"
@@ -150,7 +150,7 @@ export default function SubmissionForm() {
                 required
                 value={formData.clubCollegeName}
                 onChange={handleInputChange}
-                placeholder="e.g. Rajalakshmi Institute of Tech"
+                placeholder="e.g. Club, College, or Organization Name"
                 className="w-full px-4 py-3 rounded-xl bg-black/40 border border-white/10 text-white focus:outline-none focus:border-accent transition-colors placeholder:text-neutral-600 text-sm"
               />
             </div>
