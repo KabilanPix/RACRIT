@@ -2,8 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import { uploadPhotoToDrive } from "@/lib/googleDrive";
 
-// Deadline: Nov 30, 2026, 23:59:59 IST (UTC+5:30)
-const DEADLINE = new Date("2026-11-30T23:59:59+05:30").getTime();
+// Deadline: Dec 04, 2026, 23:59:59 IST (UTC+5:30)
+const DEADLINE = new Date("2026-12-04T23:59:59+05:30").getTime();
 const MAX_FILE_SIZE_BYTES = 15 * 1024 * 1024; // 15MB
 
 export async function POST(req: NextRequest) {

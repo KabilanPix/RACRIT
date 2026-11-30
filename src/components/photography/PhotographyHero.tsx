@@ -4,8 +4,8 @@ import React, { useState, useEffect } from "react";
 import { Camera, Calendar, Award, Sparkles, ChevronDown } from "lucide-react";
 
 export default function PhotographyHero() {
-  // Target: Nov 30, 2026 23:59:59 IST
-  const targetDate = new Date("2026-11-30T23:59:59+05:30").getTime();
+  // Target: Dec 04, 2026 23:59:59 IST
+  const targetDate = new Date("2026-12-04T23:59:59+05:30").getTime();
   const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
@@ -94,7 +94,7 @@ export default function PhotographyHero() {
         {/* Deadline Notice */}
         <div className="flex items-center gap-2 text-text-light/70 text-xs sm:text-sm mt-6">
           <Calendar className="w-4 h-4 text-accent" />
-          <span>Deadline: November 30, 2026 (11:59 PM IST)</span>
+          <span>Deadline: December 04, 2026 (11:59 PM IST)</span>
         </div>
       </div>
     </section>

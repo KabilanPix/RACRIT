@@ -49,7 +49,7 @@ export default function EventGuidelines() {
     {
       num: "06",
       title: "Submission Deadline",
-      description: "Submit entries through the official submission form on or before 30 November 2026.",
+      description: "Submit entries through the official submission form on or before 04 December 2026.",
       icon: <CalendarCheck className="w-5 h-5 text-amber-400" />,
       accent: "border-amber-500/20 hover:border-amber-500/50",
     },
