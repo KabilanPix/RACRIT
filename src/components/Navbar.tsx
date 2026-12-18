@@ -31,10 +31,10 @@ export default function Navbar() {
         <Link href="/members" className="hover:text-white transition-colors">MEMBERS LIST</Link>
         <Link href="/magazine" className="hover:text-white transition-colors">MAGAZINE</Link>
         <Link 
-          href="/photo-contest" 
+          href="/roots-across-borders" 
           className="text-black bg-accent hover:bg-accent-hover font-semibold px-3 py-1.5 rounded-lg transition-all text-xs tracking-wide shadow-[0_0_15px_rgba(43,238,52,0.3)]"
         >
-          📸 THE UNSEEN
+          ROOTS RELAY
         </Link>
       </nav>
       
@@ -65,11 +65,11 @@ export default function Navbar() {
           <Link href="/members" onClick={() => setIsOpen(false)} className="hover:text-white transition-colors w-full">MEMBERS LIST</Link>
           <Link href="/magazine" onClick={() => setIsOpen(false)} className="hover:text-white transition-colors w-full">MAGAZINE</Link>
           <Link 
-            href="/photo-contest" 
+            href="/roots-across-borders" 
             onClick={() => setIsOpen(false)} 
             className="text-black bg-accent font-semibold px-4 py-2 rounded-xl transition-all text-center w-full text-base"
           >
-            📸 THE UNSEEN
+            ROOTS RELAY
           </Link>
         </div>
       </div>

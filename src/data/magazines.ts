@@ -114,5 +114,28 @@ export const magazines: MagazineIssue[] = [
     },
     description: "A Halloween Gothic mystery edition capturing nighttime drives, collaborative teamwork, and hauntingly good achievements.",
     highlights: ["Halloween Special", "Gothic Aesthetics", "Team Milestones"]
+  },
+  {
+    id: "november-edition",
+    issueNumber: "Issue 05",
+    month: "November",
+    year: "2024",
+    monthIndex: 11,
+    title: "November Edition",
+    series: "RIT Beyond the Pages",
+    subtitle: "Reflections That Inspire, Projects That Matter",
+    tagline: "Beyond the tasks. Beyond the titles. Beyond ourselves.",
+    coverImage: "/magazines/november-edition.jpg",
+    readUrl: "/magazines/november-edition.pdf",
+    themeColor: {
+      accent: "#2BEE34",
+      border: "border-emerald-500/30",
+      glow: "hover:shadow-[0_0_35px_rgba(43,238,52,0.35)]",
+      badgeBg: "bg-emerald-500/10",
+      badgeText: "text-emerald-400",
+      gradient: "from-emerald-500/20 via-transparent to-transparent"
+    },
+    description: "A collection of ideas, efforts, and every small step that built something bigger — documenting our November milestones and fellowship.",
+    highlights: ["November Edition", "Club Milestones", "Fellowship & Service"]
   }
 ];
