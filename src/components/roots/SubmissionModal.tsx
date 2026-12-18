@@ -515,13 +515,13 @@ export default function SubmissionModal({
 
               <div>
                 <label className="block text-xs font-medium text-text-light">
-                  Short Message / Social Handle (optional)
+                  Official Email / Contact No. / Social Media (optional)
                 </label>
                 <input
                   type="text"
                   value={socialHandle}
                   onChange={(e) => setSocialHandle(e.target.value)}
-                  placeholder="@yourclub"
+                  placeholder="e.g. club@rotaract.org, +91 98765 43210, or @yourclub"
                   className="mt-1 w-full rounded-xl border border-white/15 bg-background px-3.5 py-2.5 text-sm text-white focus:border-accent focus:outline-none"
                 />
               </div>

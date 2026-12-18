@@ -266,6 +266,13 @@ export default function TreeCanvas({
 
   return (
     <div className="relative w-full overflow-hidden rounded-3xl border border-white/5 bg-gradient-to-b from-[#0a0a0a] via-[#060b18] to-[#0a0a0a]">
+      {/* Subtle user hint */}
+      <div className="pointer-events-none absolute top-4 left-1/2 z-10 -translate-x-1/2">
+        <div className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-black/60 px-3.5 py-1.5 text-xs font-medium text-white/90 backdrop-blur-md shadow-lg">
+          <span className="h-2 w-2 rounded-full bg-accent animate-ping" />
+          <span>Tap any glowing bud on a branch to upload your club</span>
+        </div>
+      </div>
       {/* Subtle night-sky nebula & moonlit aura */}
       <div
         aria-hidden="true"
@@ -495,8 +502,8 @@ export default function TreeCanvas({
                     <circle
                       r={isHoveredEmpty || isSelected ? 14 : 9}
                       fill="#2BEE34"
-                      fillOpacity={isHoveredEmpty || isSelected ? 0.22 : 0.1}
-                      className="transition-all duration-300"
+                      fillOpacity={isHoveredEmpty || isSelected ? 0.22 : 0.12}
+                      className={`transition-all duration-300 ${!reducedMotion ? "animate-pulse" : ""}`}
                     />
                     {/* Bud teardrop */}
                     <path
